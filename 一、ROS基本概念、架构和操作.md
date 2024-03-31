@@ -18,7 +18,7 @@ ROS指的是机器人操作系统，通过集成大量工具、库、协议，�
 
 ROS基本操作包括创建文件夹，添加依赖，编译运行等。这里通过ROS中文件编译的完整步骤展现ROS的基本操作。
 
-![de97fd642df7831e0fa033efb27dcf7](https://github.com/kidcoconut1/ROS/assets/137392432/1d971aee-6dcf-44d1-a6a8-215736d9def3)
+<img width="751" alt="image" src="https://github.com/kidcoconut1/ROS/assets/137392432/b77195a6-2fc0-4357-8690-99ca3e69d2dc">
 
 当节点数目较多时，通过rosrun运行变得麻烦，可以在第一张图的launch文件夹里编写launch文件，然后通过 roslaunch 包名 launch文件名 来运行。launch文件具体语法见后文。
 
